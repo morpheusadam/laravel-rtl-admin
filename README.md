@@ -2,7 +2,9 @@
 
 RTL Forge (project name `RTL Dashboard`) is a Laravel 11 admin dashboard template built for right-to-left languages such as Arabic, Persian, and Hebrew, aimed at developers and agencies who need an RTL-first back office.
 
-## Overview
+[![Stars](https://img.shields.io/github/stars/morpheusadam/RtlForge?style=flat-square)](https://github.com/morpheusadam/RtlForge/stargazers) [![License](https://img.shields.io/github/license/morpheusadam/RtlForge?style=flat-square)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/morpheusadam/RtlForge?style=flat-square)](https://github.com/morpheusadam/RtlForge/commits) ![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-3-FB70A9?style=flat-square&logo=livewire&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white)
+
+## Why RTL Forge
 
 The template is a responsive admin dashboard built on Laravel 11 and Livewire 3, with layouts designed for RTL rather than mirrored from an LTR design.
 
@@ -35,7 +37,7 @@ Behind the UI it ships a working back end: a blog with articles, categories and 
 - MySQL, or another supported database
 - The `php-imagick` extension
 
-## Installation
+## Quick start
 
 ```bash
 # Install the image extension (Debian/Ubuntu)
