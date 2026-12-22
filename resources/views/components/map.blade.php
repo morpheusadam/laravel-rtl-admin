@@ -29,7 +29,7 @@
                   </div>
                   <div>
                     <h5 class="mb-1">الجوال</h5>
-                    <p>09981322051 <br class="d-none d-md-block" />09185312051</p>
+                    <p>+00 000 000 0000</p>
                   </div>
                 </div>
                 <!--/div -->
