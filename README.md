@@ -2,7 +2,7 @@
 
 RTL Forge (project name `RTL Dashboard`) is a Laravel 11 admin dashboard template built for right-to-left languages such as Arabic, Persian, and Hebrew, aimed at developers and agencies who need an RTL-first back office.
 
-[![Stars](https://img.shields.io/github/stars/morpheusadam/RtlForge?style=flat-square)](https://github.com/morpheusadam/RtlForge/stargazers) [![License](https://img.shields.io/github/license/morpheusadam/RtlForge?style=flat-square)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/morpheusadam/RtlForge?style=flat-square)](https://github.com/morpheusadam/RtlForge/commits) ![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-3-FB70A9?style=flat-square&logo=livewire&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white)
+[![Stars](https://img.shields.io/github/stars/morpheusadam/laravel-rtl-admin?style=flat-square)](https://github.com/morpheusadam/laravel-rtl-admin/stargazers) [![License](https://img.shields.io/github/license/morpheusadam/laravel-rtl-admin?style=flat-square)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/morpheusadam/laravel-rtl-admin?style=flat-square)](https://github.com/morpheusadam/laravel-rtl-admin/commits) ![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-3-FB70A9?style=flat-square&logo=livewire&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white)
 
 ## Why RTL Forge
 
@@ -123,7 +123,7 @@ rtl-dashboard/
 
 ## Contributing
 
-Read [`CONTRIBUTING.md`](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md), then open an [issue](https://github.com/morpheusadam/RtlForge/issues) or submit a pull request.
+Read [`CONTRIBUTING.md`](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md), then open an [issue](https://github.com/morpheusadam/laravel-rtl-admin/issues) or submit a pull request.
 
 ## License
 
@@ -131,7 +131,7 @@ MIT. See [`LICENSE.md`](LICENSE.md) for details.
 
 ## Author
 
-Morpheus Adam — [GitHub](https://github.com/morpheusadam) · [sam.zeonic.me](https://sam.zeonic.me) · morpheusadam95@gmail.com
+Morpheus Adam — [GitHub](https://github.com/morpheusadam) · [bineret.com](https://bineret.com) · morpheusadam95@gmail.com
 
 <!-- jala:footer:start -->
 ---
